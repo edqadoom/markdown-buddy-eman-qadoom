@@ -1,0 +1,45 @@
+---
+title: "Pharmacy Workload: R Script Documentation"
+author: "Eman Qadoom"
+date: "2026-12-09"
+output:
+  html_document:
+    toc: true
+---
+
+**AI Assistance Declaration:** ChatGPT (GPT-6.2), December 9, 2026, assisted with documentation structure, wording, formatting and local Markdown preview. Actual requests and key responses are recorded in the AI Prompt Appendix. No analysis calculations were performed. Student review and confirmation remain outstanding; this statement does not certify personal verification.
+
+# Purpose
+Document a proposed R script for describing daily inpatient pharmacy workload by shift. The script would organize fictional daily order-review counts, inspect field types and produce a summary for operational planning. The original student script was not supplied.
+
+## Inputs
+
+| Field | Expected type | Description |
+|---|---|---|
+| date | Date | Fictional reporting date |
+| shift | Character | Day, evening or night |
+| orders_reviewed | Integer | Fictional count of reviewed orders |
+
+The input must be synthetic and contain no patient identifiers. Missing values and negative counts should be checked before use.
+
+## Dependencies
+Base R is sufficient for inspecting the proposed input. The R Markdown document uses `rmarkdown` for HTML output.
+
+## Workflow
+1. Read the synthetic workload data into a data frame.
+2. Inspect column names and types.
+3. Check missing values and non-negative counts.
+4. Prepare the intended summary by shift using the student-authored script.
+
+## Example code block
+The following non-executing chunk demonstrates R syntax highlighting and the inspection step.
+
+```{r inspect-workload, eval=FALSE, echo=TRUE}
+str(workload)
+```
+
+## Outputs
+The intended result is a workload summary by shift. A completed script and student-verified results have not been supplied; no numerical findings are presented.
+
+## Verification
+Review the field names and example against the actual student script. Local Markdown preview was performed during earlier preparation; RStudio/Posit knitting is not yet confirmed.
